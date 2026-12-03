@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO: Update title and meta description if you customize your target role -->
+  <title>Francis Kian Garcia — IT &amp; Multimedia Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Francis Kian Garcia, BS Information Technology student at University of the East Caloocan (Class of 2027). Building C# WinForms systems, Unity 6 2D games, and BPMN process models. Open to IT and multimedia roles."
+  />
+
+  <!-- Fonts: Plus Jakarta Sans (headings) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Prevent flash of wrong theme before CSS paints (defaults to dark liquid-chrome vibe) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved || "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body id="top">
+  <!-- Full-page fixed liquid-chrome background visible throughout the entire site -->
+  <div class="page-chrome-bg" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =====================================================================
+       STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#top" class="brand" aria-label="Francis Kian Garcia home">
+        <img
+          class="brand-avatar"
+          src="assets/profile.jpg"
+          alt="Francis Kian Garcia"
+          width="34"
+          height="34"
+        />
+        <span class="brand-name">Francis Kian Garcia</span>
+      </a>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact Me</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          type="button"
+          aria-label="Toggle light mode"
+          aria-pressed="true"
+          title="Toggle light/dark mode"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- REPLACE: Replace resume.pdf in the root folder with your actual PDF resume -->
+        <a href="resume.pdf" class="nav-resume-link" download="Francis_Kian_Garcia_Resume.pdf">
+          <span>CV / Resume</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="8" y1="13" x2="16" y2="13"></line>
+            <line x1="8" y1="17" x2="16" y2="17"></line>
+            <line x1="8" y1="9" x2="10" y2="9"></line>
+          </svg>
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#resume" class="mobile-link">Resume</a>
+        <a href="#contact" class="mobile-link">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         1. HERO SECTION
+         =================================================================== -->
+    <section id="hero" class="hero section squish-section">
+      <div class="container">
+        <div class="hero-inner hero-chrome-card">
+          <div class="tcg-shine" aria-hidden="true"></div>
+          <p class="eyebrow">
+            BS Information Technology • Class of 2027 • Bulacan &amp; Metro Manila
+          </p>
+
+          <!-- REPLACE: Your name and target role headline -->
+          <h1 class="hero-title">Francis Kian Garcia</h1>
+          <p class="hero-headline">
+            Seeking IT &amp; Multimedia internships and entry-level roles.
+          </p>
+
+          <p class="hero-summary">
+            I build desktop applications, 2D games, and structured process workflows from scratch—turning classroom and real-world requirements into working software.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <!-- REPLACE: Ensure resume.pdf in the root directory is your latest resume -->
+            <a href="resume.pdf" class="btn btn-secondary" download="Francis_Kian_Garcia_Resume.pdf">
+              Download Resume
+            </a>
+          </div>
+        </div>
+
+        <!-- Interests & Likes (Hero) -->
+        <aside class="interest-strip interest-strip--hero" aria-label="Selected interests: music, games, cinema, and fitness">
+          <span class="interest-strip-label">Interests &amp; Likes</span>
+          <div class="interest-tiles">
+            <figure class="interest-tile">
+              <img src="assets/interests/blond.png" alt="Frank Ocean — Blonde album cover" loading="lazy" />
+              <figcaption>Blonde</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/rdr2.jpg" alt="Red Dead Redemption II cover art" loading="lazy" />
+              <figcaption>Red Dead Redemption II</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/gym.jpg" alt="Gym and fitness training" loading="lazy" />
+              <figcaption>Gym &amp; Fitness</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/gow3.jpg" alt="God of War III Remastered cover art" loading="lazy" />
+              <figcaption>God of War III</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/twd.jpg" alt="Telltale's The Walking Dead cover art" loading="lazy" />
+              <figcaption>The Walking Dead</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/marvel.jpg" alt="Marvel Studios logo" loading="lazy" />
+              <figcaption>Marvel</figcaption>
+            </figure>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. PROJECTS SECTION (3 Independent Trading Card Packs + Shining Cards)
+         =================================================================== -->
+    <section id="projects" class="section section-alt squish-section">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-subtitle">
+              Each project is sealed in its own pack. Click the top-right corner of any pack to rip it open, then click the card to flip between overview and case study.
+            </p>
+          </div>
+          <button id="rewrap-pack-btn" class="btn btn-secondary btn-sm" type="button" hidden>
+            Re-wrap Packs
+          </button>
+        </div>
+
+        <!-- 3 INDEPENDENT PROJECT SLOTS (Each starts wrapped; opens individually) -->
+        <div id="projects-grid" class="projects-grid">
+          <!-- SLOT 1: Student Attendance Monitoring System -->
+          <div class="project-slot" data-opened="false">
+            <div class="card-pack" data-state="wrapped">
+              <button
+                class="pack-tear-strip"
+                type="button"
+                aria-label="Click top-right corner to open Project 01 pack: Student Attendance Monitoring System"
+              >
+                <span class="tear-perforation" aria-hidden="true"></span>
+                <span class="tear-label">OPEN PACK &rarr;</span>
+              </button>
+
+              <div class="pack-body">
+                <div class="pack-top-meta">
+                  <span class="pack-badge">PACK #01</span>
+                  <span class="pack-vertical-tag" aria-hidden="true">DESKTOP • SQL</span>
+                </div>
+
+                <div class="pack-title-block">
+                  <p class="pack-title">
+                    <span>Project</span>
+                    <span>Card</span>
+                    <span>#001</span>
+                  </p>
+                </div>
+
+                <div class="pack-footer-meta">
+                  <span>PROJECT PACK</span>
+                  <span>1 CARD</span>
+                </div>
+              </div>
+            </div>
+
+            <article class="tcg-card" data-flipped="false" hidden>
+              <div
+                class="tcg-card-inner"
+                role="button"
+                tabindex="0"
+                aria-pressed="false"
+                aria-label="Student Attendance Monitoring System card. Click to flip for full case study."
+              >
+                <!-- FRONT FACE -->
+                <div class="tcg-face tcg-front">
+                  <div class="tcg-shine" aria-hidden="true"></div>
+                  <div class="tcg-card-header">
+                    <span class="tcg-num">#001</span>
+                    <span class="tcg-type">DESKTOP • SQL</span>
+                  </div>
+
+                  <div class="tcg-art">
+                    <!-- REPLACE: Swap src with a real PNG/JPG screenshot in assets/ when ready -->
+                    <img
+                      src="assets/project-attendance.svg"
+                      alt="Interface preview of the Student Attendance Monitoring System showing Admin, Teacher, and Student C# WinForms apps synced with MySQL"
+                      width="800"
+                      height="450"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div class="tcg-front-copy">
+                    <h3 class="project-title">Student Attendance Monitoring System</h3>
+                    <p class="project-lead">
+                      Three connected C# WinForms apps (Admin, Teacher, Student) sharing an online MySQL database for class attendance.
+                    </p>
+                  </div>
+
+                  <ul class="tech-tags" aria-label="Technologies used">
+                    <li>C#</li>
+                    <li>WinForms</li>
+                    <li>Visual Studio</li>
+                    <li>MySQL</li>
+                  </ul>
+
+                  <div class="tcg-flip-hint">
+                    <span>Click card to flip &orarr;</span>
+                  </div>
+                </div>
+
+                <!-- BACK FACE -->
+                <div class="tcg-face tcg-back">
+                  <div class="tcg-shine" aria-hidden="true"></div>
+                  <div class="tcg-card-header">
+                    <span class="tcg-num">#001 • CASE STUDY</span>
+                    <span class="tcg-type">FLIP &orarr;</span>
+                  </div>
+
+                  <h3 class="project-title">Student Attendance Monitoring System</h3>
+
+                  <dl class="case-study">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>Manual attendance sheets made recording, verifying, and monitoring student attendance across classes slow and error-prone.</dd>
+                    </div>
+                    <div>
+                      <dt>What I Built</dt>
+                      <dd>Three role-specific WinForms apps—Admin, Teacher, and Student—connected to a hosted MySQL database for centralized roll calls and logs.</dd>
+                    </div>
+                    <div>
+                      <dt>Role &amp; Challenges</dt>
+                      <dd>Designed the multi-app architecture, keeping database schemas, permissions, and live attendance updates consistent across all three clients.</dd>
+                    </div>
+                  </dl>
+
+                  <div class="project-links">
+                    <!-- REPLACE: Add your GitHub repository URL and live/video demo URL -->
+                    <a href="https://github.com/your-username/attendance-monitoring-system" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                      GitHub
+                    </a>
+                    <a href="#contact" class="btn btn-ghost btn-sm" aria-label="Request demo for Student Attendance Monitoring System">
+                      Demo (Coming Soon)
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- SLOT 2: Dungeon Seeker (2D Unity Game) -->
+          <div class="project-slot" data-opened="false">
+            <div class="card-pack" data-state="wrapped">
+              <button
+                class="pack-tear-strip"
+                type="button"
+                aria-label="Click top-right corner to open Project 02 pack: Dungeon Seeker (2D Unity Game)"
+              >
+                <span class="tear-perforation" aria-hidden="true"></span>
+                <span class="tear-label">OPEN PACK &rarr;</span>
+              </button>
+
+              <div class="pack-body">
+                <div class="pack-top-meta">
+                  <span class="pack-badge">PACK #02</span>
+                  <span class="pack-vertical-tag" aria-hidden="true">GAME DEV • 2D</span>
+                </div>
+
+                <div class="pack-title-block">
+                  <p class="pack-title">
+                    <span>Project</span>
+                    <span>Card</span>
+                    <span>#002</span>
+                  </p>
+                </div>
+
+                <div class="pack-footer-meta">
+                  <span>PROJECT PACK</span>
+                  <span>1 CARD</span>
+                </div>
+              </div>
+            </div>
+
+            <article class="tcg-card" data-flipped="false" hidden>
+              <div
+                class="tcg-card-inner"
+                role="button"
+                tabindex="0"
+                aria-pressed="false"
+                aria-label="Dungeon Seeker (2D Unity Game) card. Click to flip for full case study."
+              >
+                <!-- FRONT FACE -->
+                <div class="tcg-face tcg-front">
+                  <div class="tcg-shine" aria-hidden="true"></div>
+                  <div class="tcg-card-header">
+                    <span class="tcg-num">#002</span>
+                    <span class="tcg-type">GAME DEV • 2D</span>
+                  </div>
+
+                  <div class="tcg-art">
+                    <img
+                      src="assets/dungeon-seeker.jpg"
+                      alt="Title screen of Dungeon Seeker (2D Unity Game) showing pixel-art dungeon entrance and hero"
+                      width="1024"
+                      height="512"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div class="tcg-front-copy">
+                    <h3 class="project-title">Dungeon Seeker (2D Unity Game)</h3>
+                    <p class="project-lead">
+                      Top-down 2D action game with attack, dodge, and arrow mechanics, key-and-door progression, and a boss finale.
+                    </p>
+                  </div>
+
+                  <ul class="tech-tags" aria-label="Technologies used">
+                    <li>Unity 6 2D</li>
+                    <li>C#</li>
+                    <li>Git</li>
+                    <li>Game Design</li>
+                  </ul>
+
+                  <div class="tcg-flip-hint">
+                    <span>Click card to flip &orarr;</span>
+                  </div>
+                </div>
+
+                <!-- BACK FACE -->
+                <div class="tcg-face tcg-back">
+                  <div class="tcg-shine" aria-hidden="true"></div>
+                  <div class="tcg-card-header">
+                    <span class="tcg-num">#002 • CASE STUDY</span>
+                    <span class="tcg-type">FLIP &orarr;</span>
+                  </div>
+
+                  <h3 class="project-title">Dungeon Seeker (2D Unity Game)</h3>
+
+                  <dl class="case-study">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>Deliver a responsive top-down dungeon crawler with clear combat feedback and structured level progression within a team schedule.</dd>
+                    </div>
+                    <div>
+                      <dt>What I Built</dt>
+                      <dd>Player controller with attack, dodge, and arrow mechanics, interactive key-and-door room progression, and a boss finale in Unity 6 2D.</dd>
+                    </div>
+                    <div>
+                      <dt>Role &amp; Challenges</dt>
+                      <dd>Project Manager and Lead Programmer—coordinating milestones while tuning hitbox timing, dodge frames, and boss state transitions.</dd>
+                    </div>
+                  </dl>
+
+                  <div class="project-links">
+                    <!-- REPLACE: Add your GitHub repository URL and playable build/itch.io/video demo URL -->
+                    <a href="https://github.com/your-username/unity-2d-dungeon-game" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                      GitHub
+                    </a>
+                    <a href="#contact" class="btn btn-ghost btn-sm" aria-label="Request demo for Dungeon Seeker (2D Unity Game)">
+                      Demo (Coming Soon)
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- SLOT 3: BPMN Laundry Shop Process Redesign -->
+          <div class="project-slot" data-opened="false">
+            <div class="card-pack" data-state="wrapped">
+              <button
+                class="pack-tear-strip"
+                type="button"
+                aria-label="Click top-right corner to open Project 03 pack: BPMN Laundry Shop Process Redesign"
+              >
+                <span class="tear-perforation" aria-hidden="true"></span>
+                <span class="tear-label">OPEN PACK &rarr;</span>
+              </button>
+
+              <div class="pack-body">
+                <div class="pack-top-meta">
+                  <span class="pack-badge">PACK #03</span>
+                  <span class="pack-vertical-tag" aria-hidden="true">SYSTEMS • BPMN</span>
+                </div>
+
+                <div class="pack-title-block">
+                  <p class="pack-title">
+                    <span>Project</span>
+                    <span>Card</span>
+                    <span>#003</span>
+                  </p>
+                </div>
+
+                <div class="pack-footer-meta">
+                  <span>PROJECT PACK</span>
+                  <span>1 CARD</span>
+                </div>
+              </div>
+            </div>
+
+            <article class="tcg-card" data-flipped="false" hidden>
+              <div
+                class="tcg-card-inner"
+                role="button"
+                tabindex="0"
+                aria-pressed="false"
+                aria-label="BPMN Laundry Shop Process Redesign card. Click to flip for full case study."
+              >
+                <!-- FRONT FACE -->
+                <div class="tcg-face tcg-front">
+                  <div class="tcg-shine" aria-hidden="true"></div>
+                  <div class="tcg-card-header">
+                    <span class="tcg-num">#003</span>
+                    <span class="tcg-type">SYSTEMS • BPMN</span>
+                  </div>
+
+                  <div class="tcg-art">
+                    <!-- REPLACE: Swap src with an exported PNG of your To-Be BPMN diagram in assets/ -->
+                    <img
+                      src="assets/project-bpmn.svg"
+                      alt="BPMN To-Be process diagram showing customer drop-off, tablet order logging, and claim receipt printing"
+                      width="800"
+                      height="450"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div class="tcg-front-copy">
+                    <h3 class="project-title">BPMN Laundry Shop Process Redesign</h3>
+                    <p class="project-lead">
+                      As-Is and To-Be BPMN process models based on an owner interview, introducing a tablet and receipt printing system.
+                    </p>
+                  </div>
+
+                  <ul class="tech-tags" aria-label="Technologies used">
+                    <li>BPMN</li>
+                    <li>Process Docs</li>
+                    <li>Systems Analysis</li>
+                  </ul>
+
+                  <div class="tcg-flip-hint">
+                    <span>Click card to flip &orarr;</span>
+                  </div>
+                </div>
+
+                <!-- BACK FACE -->
+                <div class="tcg-face tcg-back">
+                  <div class="tcg-shine" aria-hidden="true"></div>
+                  <div class="tcg-card-header">
+                    <span class="tcg-num">#003 • CASE STUDY</span>
+                    <span class="tcg-type">FLIP &orarr;</span>
+                  </div>
+
+                  <h3 class="project-title">BPMN Laundry Shop Process Redesign</h3>
+
+                  <dl class="case-study">
+                    <div>
+                      <dt>Problem</dt>
+                      <dd>A local laundry shop relied on manual order tracking, creating bottlenecks and misplaced order details during peak hours.</dd>
+                    </div>
+                    <div>
+                      <dt>What I Built</dt>
+                      <dd>As-Is and To-Be BPMN process models proposing a tablet-based order entry and receipt printing system to track every order.</dd>
+                    </div>
+                    <div>
+                      <dt>Role &amp; Challenges</dt>
+                      <dd>Conducted the owner interview, mapped informal daily habits into BPMN notation, and designed a practical To-Be flow for staff.</dd>
+                    </div>
+                  </dl>
+
+                  <div class="project-links">
+                    <!-- REPLACE: Link to a PDF or repository containing your BPMN diagrams and documentation -->
+                    <a href="https://github.com/your-username/bpmn-laundry-redesign" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                      Documentation
+                    </a>
+                    <a href="#contact" class="btn btn-ghost btn-sm" aria-label="Request BPMN diagram walkthrough">
+                      Case Study PDF
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SKILLS SECTION
+         =================================================================== -->
+    <section id="skills" class="section squish-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills &amp; Tools</h2>
+          <p class="section-subtitle">
+            Core languages, development tools, database systems, and documentation practices I use in academic and team projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 class="skill-group-title">Languages</h3>
+            <ul class="skill-list">
+              <li>C#</li>
+              <li>Java</li>
+              <li>C++</li>
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Tools &amp; Frameworks</h3>
+            <ul class="skill-list">
+              <li>Visual Studio</li>
+              <li>WinForms</li>
+              <li>Unity 6 (2D)</li>
+              <li>Git</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Databases</h3>
+            <ul class="skill-list">
+              <li>MySQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Process &amp; Analysis</h3>
+            <ul class="skill-list">
+              <li>BPMN</li>
+              <li>Process Documentation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. ABOUT SECTION
+         =================================================================== -->
+    <section id="about" class="section section-alt squish-section">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <h2 class="section-title">About Me</h2>
+          <!-- REPLACE: Adjust bio copy as you gain new experience -->
+          <p>
+            I am a Bachelor of Science in Information Technology student at the University of the East Caloocan, graduating in 2027. I enjoy building software and interactive systems from scratch—whether that means connecting three C# desktop apps to a shared MySQL database, programming combat mechanics in Unity 6, or mapping out clearer business workflows with BPMN.
+          </p>
+          <p>
+            Across my projects, I focus on learning new tools quickly, writing maintainable logic, and shipping practical solutions that solve real problems. I am currently looking for IT or multimedia internships and entry-level opportunities where I can contribute to software development, game/interactive media, or systems analysis.
+          </p>
+        </div>
+
+        <aside class="about-facts" aria-label="Quick details">
+          <dl class="facts-list">
+            <div>
+              <dt>Education</dt>
+              <dd>BS in Information Technology, University of the East Caloocan (Graduating 2027)</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Bulacan &amp; Metro Manila, Philippines</dd>
+            </div>
+            <div>
+              <dt>Work Setup</dt>
+              <dd>Open to Remote, Onsite, or Hybrid</dd>
+            </div>
+            <div>
+              <dt>Target Roles</dt>
+              <dd>IT &amp; Multimedia Internships / Entry-Level</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <!-- Interests Accent 3/3 (About — Music & Series) -->
+      <div class="container">
+        <aside class="interest-strip interest-strip--wide" aria-label="Favorite music albums and series">
+          <span class="interest-strip-label">Albums &amp; Series on Rotation</span>
+          <div class="interest-tiles">
+            <figure class="interest-tile">
+              <img src="assets/interests/igor.png" alt="Tyler, The Creator — IGOR album cover" loading="lazy" />
+              <figcaption>IGOR</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/takecare.jpg" alt="Drake — Take Care album cover" loading="lazy" />
+              <figcaption>Take Care</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/b99.jpg" alt="Brooklyn Nine-Nine series poster" loading="lazy" />
+              <figcaption>Brooklyn Nine-Nine</figcaption>
+            </figure>
+            <figure class="interest-tile">
+              <img src="assets/interests/suits.jpg" alt="Suits series poster" loading="lazy" />
+              <figcaption>Suits</figcaption>
+            </figure>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. RESUME SECTION
+         =================================================================== -->
+    <section id="resume" class="section squish-section">
+      <div class="container">
+        <div class="resume-card">
+          <div class="resume-info">
+            <h2 class="section-title">Resume</h2>
+            <p class="resume-text">
+              Download a one-page summary of my education, technical stack, and project work in C#, Unity 6, MySQL, and BPMN process modeling.
+            </p>
+          </div>
+          <div class="resume-actions">
+            <!-- REPLACE: Put your actual resume.pdf in the root folder -->
+            <a href="resume.pdf" class="btn btn-primary" download="Francis_Garcia_Resume.pdf">
+              Download Resume (PDF)
+            </a>
+            <a href="resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              View in Browser
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CONTACT SECTION (Direct links only, no form)
+         =================================================================== -->
+    <section id="contact" class="section section-alt squish-section">
+      <div class="container contact-inner">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-subtitle">
+          Available for IT and multimedia internships or entry-level roles in Bulacan, Metro Manila, or remote teams.
+        </p>
+
+        <ul class="contact-links">
+          <li>
+            <a href="mailto:franciskiangarcia@gmail.com" class="contact-card">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">franciskiangarcia@gmail.com</span>
+            </a>
+          </li>
+
+          <!-- REPLACE: Update with your real GitHub profile URL -->
+          <li>
+            <a href="https://github.com/your-username" class="contact-card" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/your-username</span>
+            </a>
+          </li>
+
+          <!-- REPLACE: Update with your real LinkedIn profile URL -->
+          <li>
+            <a href="https://www.linkedin.com/in/your-username" class="contact-card" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/your-username</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Francis Kian Garcia. Built with semantic HTML, CSS, and vanilla JavaScript.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

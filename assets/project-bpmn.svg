@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title-bpmn">
+  <title id="title-bpmn">BPMN Laundry Shop Process Redesign — As-Is to To-Be Diagram Preview</title>
+  <rect width="800" height="450" fill="#f8fafc"/>
+  <!-- Swimlane container -->
+  <rect x="56" y="48" width="688" height="354" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="56" y="48" width="688" height="44" rx="12" fill="#f1f5f9"/>
+  <rect x="56" y="80" width="688" height="12" fill="#f1f5f9"/>
+  <text x="80" y="75" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1e293b">To-Be BPMN Process • Tablet &amp; Receipt Order Tracking</text>
+  <!-- Lane divider -->
+  <line x1="56" y1="246" x2="744" y2="246" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="80" y="118" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#64748b">CUSTOMER</text>
+  <text x="80" y="272" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f766e">STAFF + TABLET POS</text>
+
+  <!-- Start Event -->
+  <circle cx="132" cy="168" r="18" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <line x1="150" y1="168" x2="196" y2="168" stroke="#64748b" stroke-width="2"/>
+  <polygon points="196,168 188,163 188,173" fill="#64748b"/>
+
+  <!-- Task 1 -->
+  <rect x="200" y="140" width="128" height="56" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="264" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e293b">Drop Off Laundry</text>
+
+  <!-- Flow down to staff -->
+  <line x1="264" y1="196" x2="264" y2="292" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="264,296 259,288 269,288" fill="#64748b"/>
+
+  <!-- Task 2 -->
+  <rect x="200" y="300" width="144" height="56" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="272" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0f766e">Log Order on Tablet</text>
+  <text x="272" y="343" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#475569">Assign Order ID</text>
+
+  <!-- Arrow to Task 3 -->
+  <line x1="344" y1="328" x2="398" y2="328" stroke="#64748b" stroke-width="2"/>
+  <polygon points="398,328 390,323 390,333" fill="#64748b"/>
+
+  <!-- Task 3 -->
+  <rect x="402" y="300" width="148" height="56" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="476" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1d4ed8">Print Claim Receipt</text>
+  <text x="476" y="343" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#475569">Status: In Queue</text>
+
+  <!-- Arrow to End -->
+  <line x1="550" y1="328" x2="622" y2="328" stroke="#64748b" stroke-width="2"/>
+  <polygon points="622,328 614,323 614,333" fill="#64748b"/>
+
+  <!-- End Event -->
+  <circle cx="648" cy="328" r="18" fill="#f0fdfa" stroke="#0f766e" stroke-width="4"/>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="obsidianBase" cx="52%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#222328"/>
+      <stop offset="45%" stop-color="#0d0d10"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+
+    <linearGradient id="chromeRibbon1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#a1a1aa"/>
+      <stop offset="36%" stop-color="#18181b"/>
+      <stop offset="56%" stop-color="#f4f4f5"/>
+      <stop offset="76%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#d4d4d8"/>
+    </linearGradient>
+
+    <linearGradient id="chromeRibbon2" x1="15%" y1="100%" x2="88%" y2="0%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="28%" stop-color="#71717a"/>
+      <stop offset="46%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#18181b"/>
+      <stop offset="82%" stop-color="#e4e4e7"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+
+    <linearGradient id="chromeHighlight" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#d4d4d8" stop-opacity="0.35"/>
+      <stop offset="80%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="fineGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#obsidianBase)"/>
+
+  <!-- Deep sweeping liquid fold -->
+  <path d="M -120 -60 C 260 280, 480 560, 860 500 C 1180 450, 1340 160, 1680 -40 L 1680 120 C 1320 320, 1140 620, 800 660 C 420 700, 180 420, -120 140 Z"
+        fill="url(#chromeRibbon1)" opacity="0.85" filter="url(#softGlow)"/>
+
+  <!-- Primary glossy silver wave -->
+  <path d="M -80 60 C 280 390, 540 590, 880 520 C 1180 460, 1360 190, 1680 10 L 1680 85 C 1350 265, 1160 545, 840 595 C 480 650, 220 450, -80 140 Z"
+        fill="url(#chromeRibbon2)" opacity="0.92"/>
+
+  <!-- Lower molten chrome pool -->
+  <path d="M 140 960 C 420 680, 760 640, 1080 440 C 1340 275, 1480 120, 1660 240 L 1660 960 Z"
+        fill="url(#chromeRibbon1)" opacity="0.55" filter="url(#softGlow)"/>
+
+  <!-- Crisp specular metallic streaks -->
+  <path d="M 40 0 C 310 350, 560 535, 875 475 C 1160 420, 1350 185, 1620 0"
+        fill="none" stroke="url(#chromeHighlight)" stroke-width="18" stroke-linecap="round" filter="url(#fineGlow)"/>
+
+  <path d="M 110 0 C 360 320, 600 490, 885 435 C 1135 385, 1320 170, 1560 0"
+        fill="none" stroke="url(#chromeHighlight)" stroke-width="6" stroke-linecap="round"/>
+
+  <path d="M 220 900 C 520 690, 820 660, 1120 450 C 1320 310, 1450 220, 1620 260"
+        fill="none" stroke="url(#chromeHighlight)" stroke-width="24" stroke-linecap="round" filter="url(#fineGlow)" opacity="0.85"/>
+
+  <path d="M 520 900 C 760 720, 1060 610, 1340 360 C 1460 250, 1540 230, 1620 280"
+        fill="none" stroke="url(#chromeHighlight)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+</svg>
